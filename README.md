@@ -5,7 +5,7 @@
 <h4>🧑‍💻 About Me</h4>
   <ul align="left">
 <li>Freelance Frontend Developer</li>
-<li>Frontend Developer at Mirrorful Co </li>
+<li>Frontend Engineer at Mirrorful Co </li>
 <li>Reach me at `bassamhafez790@gmail.com`  </li>
   </ul>
 
